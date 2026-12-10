@@ -1076,6 +1076,10 @@ tr:nth-child(even) {
     font-weight: 700;
 }
 
+.work-status.wip > span { background: #f5b942; }
+.work-status.archived > span { background: #ef6363; }
+.work-image > i { color: var(--text-muted); }
+
 /* Masonry gallery */
 .photo-gallery { columns: 3 18rem; column-gap: 1rem; }
 
